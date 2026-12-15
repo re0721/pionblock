@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# ---- Experiment outputs (never commit data / checkpoints / logs) ----
+results/
+logs/
+*.pkl
+*.pyt
+*.pt
+*.npy
+*.csv
+*.png
+*.jpg
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Secrets / credentials ----
+.env
+*.key
+*.pem
+id_*
+credentials*
+*secret*
+*token*
+*.p12

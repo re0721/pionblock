@@ -1,0 +1,18 @@
+# Reproducible environment for Pion / Block-Pion on MetaWorld (CPU training).
+# These are the exact versions that produced the reference B-K2 result
+# (Set1, Seed1, AUC 6.97375). The code also runs on newer versions
+# (e.g. torch 2.12, metaworld 3.0.0, mujoco 3.12, gymnasium 1.4), but pinning
+# the historical versions below reproduces the reported numbers exactly.
+#
+# NOTE ON METAWORLD VERSIONING:
+#   - "metaworld" here is the *Python package* version (2.0.0).
+#   - The *task API* used by this repo is the V3 benchmark API: every task is a
+#     "-v3" environment (ALL_V3_ENVIRONMENTS_GOAL_HIDDEN), and train.py records
+#     `metaworld_api_version=3`. The package version number and the V3 task API
+#     are independent; do not confuse them.
+
+torch==2.5.1
+numpy==1.26.4
+gymnasium==1.3.0
+mujoco==3.2.5
+metaworld==2.0.0
