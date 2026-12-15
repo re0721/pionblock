@@ -20,6 +20,9 @@ logs/
 *.png
 *.jpg
 *.pdf
+# Documentation figures (committed as part of the README)
+!assets/
+!assets/*.png
 *.zip
 *.tar
 *.tar.gz

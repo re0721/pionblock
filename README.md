@@ -162,6 +162,8 @@ COET codebase (where the AUC is the trapezoidal integral of the success rate ove
 10M steps, normalized to 10M). The exact configuration is reproduced by the
 command in Section 5.
 
+![Success rate for Pion and Block-Pion (Scheme B) with block counts K=2/8/16](assets/scheme_b_k2_k8_k16.png)
+
 The `experiment_id` encodes the full configuration:
 
 ```
